@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOWNHILL — The Gravity Maze</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand"><span id="brand-mark">◐</span> DOWNHILL <span id="brand-sub">THE GRAVITY MAZE</span></div>
+    <div id="tagline">You never move the orb. You rotate the world — gravity does the walking.</div>
+    <div id="top-actions">
+      <button id="btn-help" class="chip-btn" type="button">? How to play</button>
+      <button id="btn-sound" class="chip-btn" type="button">♪ Sound on</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <aside id="hud-panel" class="panel">
+      <div id="level-name">LEVEL 1 · FIRST TILT</div>
+      <div id="level-goal">Roll the sun-orb to the EXIT gate.</div>
+      <div class="stat-grid">
+        <div class="stat"><label>TIME</label><strong id="stat-time">0:00.0</strong></div>
+        <div class="stat"><label>ROTATIONS</label><strong id="stat-rot">0</strong></div>
+        <div class="stat"><label>PAR</label><strong id="stat-par">–</strong></div>
+        <div class="stat"><label>FALLS</label><strong id="stat-falls">0</strong></div>
+      </div>
+      <div id="shard-row"><span class="shard-label">SHARDS</span><span id="shard-icons">◆ ◆ ◆</span><span class="shard-label">SCORE</span><strong id="stat-score">0</strong></div>
+      <div id="gravity-box">
+        <div id="gravity-arrow">⬇</div>
+        <div><div id="gravity-word">GRAVITY: DOWN</div><div id="gravity-hint">the orb falls this way</div></div>
+      </div>
+      <div id="rotate-controls">
+        <button id="btn-rot-left" class="rotate-btn" type="button">⟲<span>ROTATE<br>LEFT · Q</span></button>
+        <button id="btn-rot-right" class="rotate-btn" type="button">⟳<span>ROTATE<br>RIGHT · E</span></button>
+      </div>
+      <div id="small-controls">
+        <button id="btn-undo" class="chip-btn" type="button">↩ Undo (U)</button>
+        <button id="btn-restart" class="chip-btn" type="button">↺ Restart (R)</button>
+        <button id="btn-levels" class="chip-btn" type="button">☰ Levels</button>
+      </div>
+      <ul id="legend">
+        <li><i class="sw orb-sw"></i> Sun-orb = you</li>
+        <li><i class="sw exit-sw"></i> EXIT gate</li>
+        <li><i class="sw shard-sw"></i> Shard +250</li>
+        <li><i class="sw thorn-sw"></i> Thorn pit +5s</li>
+        <li><i class="sw moss-sw"></i> Moss brakes</li>
+        <li><i class="sw portal-sw"></i> Twin portals</li>
+      </ul>
+    </aside>
+
+    <section id="board-wrap">
+      <canvas id="board" width="880" height="880" aria-label="Gravity maze board"></canvas>
+      <div id="overlay" class="hidden">
+        <div id="overlay-card">
+          <h1 id="overlay-title">DOWNHILL</h1>
+          <p id="overlay-body"></p>
+          <div id="overlay-stats"></div>
+          <div id="overlay-buttons"></div>
+        </div>
+      </div>
+      <div id="toast" class="hidden"></div>
+    </section>
+
+    <aside id="chart-panel" class="panel">
+      <div class="panel-title">EXPEDITION CHART</div>
+      <canvas id="chart" width="300" height="300" aria-label="Chart map that fills as you explore"></canvas>
+      <div id="chart-bar-track"><div id="chart-bar"></div></div>
+      <div id="chart-label">MAP 0% CHARTED</div>
+      <p id="chart-note">Rolled corridors ink gold. Chart 100% for a cartographer's bonus.</p>
+      <div class="panel-title" id="campaign-title">CAMPAIGN · 8 MAZES</div>
+      <div id="campaign-dots"></div>
+      <div id="best-box">BEST <strong id="best-line">—</strong></div>
+      <div id="keys-box">
+        <div><kbd>Q</kbd>/<kbd>E</kbd> rotate · <kbd>U</kbd> undo · <kbd>R</kbd> restart · <kbd>M</kbd> mute</div>
+        <div>Mouse: click ⟲ ⟳ or drag the board to tilt</div>
+      </div>
+    </aside>
+  </main>
+  <footer id="footbar">8 hand-tuned gravity mazes · every par proven by a solver · a wrong rotation costs time, never the run</footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
