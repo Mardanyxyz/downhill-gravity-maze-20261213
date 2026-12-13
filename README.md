@@ -4,7 +4,7 @@
 ![No build step](https://img.shields.io/badge/build-none-brightgreen)
 ![Offline](https://img.shields.io/badge/network-none-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--maze--game-orange)](https://make.fun/c/best-maze-game-20261212-1200)
+[![make.fun bounty](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
 
 **You never move the orb. You rotate the world — gravity does the walking.**
 
